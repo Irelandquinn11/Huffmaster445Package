@@ -1,0 +1,22 @@
+---
+title: "Weather_Analysis"
+author: "Ireland Huffmaster"
+date: "2026-12-05"
+output: pdf_document
+---
+
+```{r}
+library(Huffmaster445Package)
+library(ggplot2)
+```
+
+```{r}
+ggplot(Flagstaff_Weather, aes(x = DATE, y = TMAX)) +
+  geom_line(na.rm = TRUE) +
+  labs(
+    title = "Flagstaff Daily Maximum Temperature",
+    x = "Date",
+    y = "Maximum Temperature"
+    )
+```
+
